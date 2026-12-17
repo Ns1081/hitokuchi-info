@@ -7,16 +7,22 @@
 </style></head>
 <body><header><div><a href="./">ひとくち雑学</a></div></header>
 <main><h1>プライバシーポリシー</h1>
-<p>ひとくち雑学の運営者専用アプリは、動画を正しいチャンネルへ非公開で登録するため、YouTube API サービスを利用します。</p>
+<p>ひとくち雑学の運営者専用アプリは、動画を正しいチャンネルへ非公開で登録し、公開後の視聴傾向を次の動画に生かすため、YouTube API サービスを利用します。</p>
 <h2>取得する情報と目的</h2>
 <p>Google認証で得たトークンを使い、許可されたチャンネルのIDを設定済みの投稿先と照合します。YouTubeへ動画、タイトル、説明文、公開範囲などを送り、応答のチャンネルID、動画ID、公開範囲、処理状況を確認します。投稿の重複を防ぐため、動画IDと作成日、話数、処理状況を記録します。アプリはGoogleアカウントのパスワードを取得しません。</p>
+<h2>公開動画の分析</h2>
+<p>運営者が別途許可した場合に、YouTubeとYouTube アナリティクスの読み取り権限を使い、対象チャンネルで一般公開中の動画だけを分析します。分析用の連携で収益の閲覧権限や動画のアップロード権限を求めることはありません。</p>
+<p>動画ごとに再生回数、平均視聴時間、平均再生率、動画の各時点での視聴者維持率、視聴者の反応を示す件数などを取得します。視聴者個人の情報や個別の視聴履歴は取得しません。あらかじめ決めたルールに従い、集計結果をもとに次の動画の編集方法を選びます。</p>
 <h2>保存場所と取り扱い</h2>
 <p>運営者の端末内に認証情報を保存し、定期実行用の認証情報はGitHub Actionsの暗号化シークレットに登録します。運営者が管理する非公開リポジトリで処理を実行し、動画と投稿用ファイルは実行結果として最長7日間保管します。処理履歴には動画IDやチャンネルIDが含まれます。運営者は不要になった履歴と認証情報を削除します。YouTube上の動画の保存と削除は運営者が管理します。</p>
-<p>ナレーション合成には台本と読み方の指示をGoogle Geminiに送ります。YouTubeから取得したデータは音声合成やAIモデルの学習に使いません。Google APIから得た情報の取り扱いは、限定使用の要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータポリシー</a>に従います。広告への利用やデータの販売は行いません。</p>
+<p>分析レポートは非公開のGitHub Actionsの実行結果として<strong>最長7日間</strong>保管します。Dotsには集計値と編集方針の要点を送り、運営者だけに通知します。通知が残るDotsのチャット履歴は、GitHubの保管期間とは別に管理されます。</p>
+<p>ナレーション合成には台本と読み方の指示をGoogle Geminiに送ります。YouTubeから取得した分析データはGeminiに送りません。アプリはYouTubeのデータを音声合成、AIモデルの学習、広告に利用せず、販売もしません。</p>
+<p>Google APIから得た情報の取り扱いは、限定使用の要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータポリシー</a>に従います。</p>
 <h2>サイトと外部サービス</h2>
 <p>この説明サイトは広告、独自のCookie、アクセス解析ツールを使用しません。配信にはGitHub Pagesを利用し、配信元がセキュリティなどの目的でIPアドレス等を処理する場合があります。Googleの認証やYouTubeの利用時には各サービスのCookie等が使われる場合があります。<a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a>と<a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシー声明</a>をご覧ください。</p>
 <h2>連携解除と削除</h2>
-<p>運営者は定期実行を停止し、端末の認証ファイル、Actionsシークレット、保存した記録や動画を削除できます。<a href="https://security.google.com/settings/security/permissions">Googleのセキュリティ設定</a>からもアクセス権を取り消せます。連携を解除しても、すでにアップロードした動画はYouTubeに残ります。動画はYouTube Studioから削除できます。</p>
+<p>運営者は定期実行とDotsの通知を停止し、端末の認証ファイル、Actionsシークレット、分析レポート、保存した記録や動画を削除できます。<a href="https://security.google.com/settings/security/permissions">Googleのセキュリティ設定</a>からもアクセス権を取り消せます。</p>
+<p>連携を解除しても、過去の通知はDotsのチャット履歴に、アップロードした動画はYouTubeに残ります。通知を含む履歴はDotsで、動画はYouTube Studioで個別に削除してください。</p>
 <h2>お問い合わせ</h2>
 <p>データの扱いに関する質問、苦情、削除のご希望は、Google認証画面のサポート窓口、または<a href="https://github.com/Ns1081/hitokuchi-info/issues/new">運営者の問い合わせ窓口</a>にお寄せください。GitHubの窓口は公開されます。個人情報、認証コードやキーは記載しないでください。</p>
 </main><footer><a href="./">アプリ紹介</a><a href="./privacy.html">プライバシーポリシー</a><a href="./terms.html">利用条件</a></footer></body></html>
